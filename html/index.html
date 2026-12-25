@@ -75,6 +75,22 @@
             flex-direction: column;
         }
 
+        /* Link back to the author's site */
+        .author-link {
+            padding-top: 1.25rem;
+            font-family: 'Source Sans 3', sans-serif;
+            font-size: 0.8rem;
+        }
+
+        .author-link a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .author-link a:hover {
+            color: var(--accent);
+        }
+
         /* Header */
         header {
             padding: 3rem 0;
@@ -283,6 +299,8 @@
 </head>
 <body>
     <div class="page-container">
+        <p class="author-link"><a href="https://gcmouli.com">&larr; gcmouli.com</a></p>
+
         <header>
             <h1 class="book-title">Son of Cauvery</h1>
             <p class="book-subtitle">A Ponniyin Selvan Retelling in English</p>
