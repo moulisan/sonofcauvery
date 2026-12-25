@@ -15,3 +15,6 @@ __pycache__/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Writing and publishing tools are private: keep them in ~/web/sonofcauvery-tools
+scripts-and-data/
